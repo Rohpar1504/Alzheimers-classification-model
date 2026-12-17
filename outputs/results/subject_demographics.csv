@@ -1,0 +1,17 @@
+section,characteristic,AD,CN,test,p_value
+Subject flow,Downloaded,14,14,,
+Subject flow,Excluded: connectivity contains NaN,2,1,,
+Subject flow,Final analysed cohort,12,13,,
+Inclusion (all downloaded scans),Scan type,Resting State fMRI,Resting State fMRI,,
+Inclusion (all downloaded scans),ADNI phase,ADNI2,ADNI2,,
+Inclusion (all downloaded scans),Field strength,3 T,3 T,,
+Inclusion (all downloaded scans),TR (s),3.00–3.00,3.00–3.00,,
+Inclusion (all downloaded scans),TE (ms),30.001,30.001,,
+Inclusion (all downloaded scans),Scanner make,Philips,Philips,,
+Final cohort,Age (years),"78.7 ± 3.8 (74.5–86.6), n=12","78.9 ± 3.2 (75.7–85.1), n=13",Mann-Whitney U,0.6244
+Final cohort,MMSE,"22.7 ± 0.6 (22–23), n=3","29.4 ± 1.1 (27–30), n=7",Mann-Whitney U,0.0147
+Final cohort,CDR global,"1.2 ± 0.8 (0.5–2), n=3","0.0 ± 0.0 (0–0), n=7",Mann-Whitney U,0.005
+Final cohort,GDS,"1.3 ± 0.6 (1–2), n=3","1.6 ± 3.3 (0–9), n=7",Mann-Whitney U,0.2241
+Final cohort,FAQ,"16.0 ± 6.6 (9–22), n=3","0.0 ± 0.0 (0–0), n=7",Mann-Whitney U,0.005
+Final cohort,Sex: male,6/12 (50%),8/13 (62%),Fisher's exact,0.6951
+Final cohort,APOE e4 carrier,12/12 (100%),2/13 (15%),Fisher's exact,0.0

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Does the Correlation Method Matter? Pearson vs. Spearman vs. Kendall Functional Connectivity for Alzheimer's Classification"
+type: software
+authors:
+  - family-names: Pareek
+    given-names: Rohan
+    affiliation: "University of Illinois Urbana-Champaign"
+repository-code: "https://github.com/Rohpar1504/Summer-2026-Research-Project"
+license: MIT
+date-released: "2026-12-22"
+keywords:
+  - Alzheimer's disease
+  - functional connectivity
+  - fMRI
+  - node2vec
+  - graph machine learning
+  - ADNI

@@ -42,4 +42,6 @@ outputs/models/*.joblib
 
 # QC overlays render subject brain images (derived ADNI data) - keep local
 outputs/figures/atlas_qc/**
+# Per-subject connectivity heatmaps (subject-level data, filenames are subject IDs)
+outputs/figures/connectivity/**
 outputs/experiments_section.docx
